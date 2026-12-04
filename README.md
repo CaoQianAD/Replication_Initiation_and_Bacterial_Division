@@ -18,6 +18,7 @@ Place the four scripts and Table S4 in the repository root, alongside the `Analy
 | Analysis_annotation_files| Supplied gene, COG and transcription-factor annotations |
 | results| Generated analysis outputs; created automatically |
 | Batch2 proteomics reproduction for Table S4| reconstructs the full protein-group abundance tables and the dnaA and hns preprocessing flags used to generate the proteomics portion of Table S4. The Batch2 DIA-NN output file (`report.parquet`) required to run the workflow is available from the corresponding author upon request. See the workflow README for processing details and instructions.|
+|SeqReads_to_Expression_PerturbationExp| provides scripts and strain-specific reference files for analyzing clean sequencing data from *dnaA*-upshift, *hns*-upshift, and thymine-regulation experiments. The workflows generate per-sample TPM expression tables from RNA-seq data and chromosome replication profiles from DNA-seq data; see the [folder README](SeqReads_to_Expression_PerturbationExp/README.md) for reference selection, input requirements, and execution instructions.
 
 Each script contains its own analysis functions. No additional analysis scripts are required. Run Babymachine_CCR_analysis.m in `all` or `omics` mode before running Babymachine_CCR_clustering_COG.R. The other two scripts can be run independently.
 
